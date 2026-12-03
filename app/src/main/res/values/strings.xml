@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Espada y Bucle</string>
+    <string name="rpg_tagline">RPG PIXEL TILEMAP</string>
+    <string name="menu_subtitle">Combate táctico por oleadas, jefes con fases de ataque, herrería para forjar espadas y armaduras, y potenciadores de bucle.</string>
+    <string name="start_adventure">Comenzar Aventura</string>
+    <string name="best_loop_format">Récord: Bucle %1$d • Oleada %2$d</string>
+    <string name="hero_class_label">Clase de Héroe</string>
+    <string name="class_knight">Paladín</string>
+    <string name="class_knight_desc">Mayor vida y tajo firme</string>
+    <string name="class_blademaster">Espadachín</string>
+    <string name="class_blademaster_desc">Estocadas ágiles y críticos</string>
+
+    <!-- Minimalist HUD -->
+    <string name="hud_hp_short">%1$d/%2$d</string>
+    <string name="hud_wave_short">B%1$d · O%2$d</string>
+    <string name="hud_enemies_short">%1$d vivos</string>
+    <string name="boss_orco_krag">Krag, Señor Orco</string>
+    <string name="boss_malakor">Malakor, Nigromante</string>
+    <string name="boss_ignis">Ignis, Dragón Ceniza</string>
+
+    <!-- Loop Draft & Shop -->
+    <string name="loop_draft_title">MEJORA DE BUCLE</string>
+    <string name="loop_draft_subtitle">Oleada %1$d superada • Elige un potenciador y visita la Herrería</string>
+    <string name="boss_relic_subtitle">¡Jefe derrotado! Nuevo bucle %1$d • Elige una Reliquia</string>
+    <string name="tab_upgrades">Potenciadores</string>
+    <string name="tab_shop">Herrería (%1$d)</string>
+    <string name="shop_swords_title">Espadas</string>
+    <string name="shop_armors_title">Armaduras</string>
+    <string name="shop_consumable_title">Suministros</string>
+    <string name="shop_buy_format">Comprar %1$d</string>
+    <string name="shop_equipped">Equipado</string>
+    <string name="shop_owned_equip">Equipar</string>
+    <string name="shop_heal_potion">Poción Carmesí</string>
+    <string name="shop_heal_potion_desc">Restaura +60 de vida y detiene el sangrado</string>
+    <string name="shop_antidote_potion">Antídoto Tóxico</string>
+    <string name="shop_antidote_potion_desc">Limpia veneno, fuego y maldición; otorga Égida (12s)</string>
+    <string name="shop_elixir_gold">Elixir Dorado</string>
+    <string name="shop_elixir_gold_desc">Vida y maná al 100%, limpia estados y activa Frenesí</string>
+    <string name="shop_continue_wave">Siguiente Oleada</string>
+    <string name="upgrade_level_format">Niv. %1$d</string>
+
+    <!-- Controls & Menus -->
+    <string name="paused_title">Pausa</string>
+    <string name="resume_button">Continuar</string>
+    <string name="restart_button">Reiniciar partida</string>
+    <string name="menu_button">Menú principal</string>
+    <string name="music_label">Música</string>
+    <string name="sfx_label">Efectos</string>
+    <string name="volume_music_label">Vol. Música</string>
+    <string name="volume_sfx_label">Vol. Efectos</string>
+    <string name="gameover_title">Has caído</string>
+    <string name="gameover_loop_stats">Bucle %1$d • Oleada %2$d</string>
+    <string name="hud_score_label">PUNTOS</string>
+    <string name="hud_kills_label">BAJAS</string>
+    <string name="hud_coins_label">MONEDAS</string>
+    <string name="play_again_button">Reintentar Bucle</string>
+    <string name="controls_hint">Arrastra para mover • Esquiva líneas rojas • Toca Atacar o Tajo</string>
+    <string name="btn_attack">Atacar</string>
+    <string name="btn_spin_slash">Tajo</string>
+    <string name="btn_dash">Esquiva</string>
+    <string name="cd_pause">Pausar juego</string>
+    <string name="cd_sound_on">Silenciar audio</string>
+    <string name="cd_sound_off">Activar audio</string>
+    <string name="cd_rpg_banner">Arte pixel art del calabozo</string>
+</resources>
